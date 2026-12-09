@@ -1,2 +1,2 @@
-# Pokemon-Rejuvenation-14.0.28-Animierte-Sprites v3.4
+# Pokemon-Rejuvenation-14.0.32-Animierte-Sprites v3.4
 Animation-Sprites
